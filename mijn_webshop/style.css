@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #141414;
+    color: #b70202;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ce0303;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Aangepast naar .producten i.p.v. .comics */
+.producten {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Aangepast naar .product i.p.v. .kaart */
+.product {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.product img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.product h3 {
+    margin: 10px 0 5px;
+}
+
+.prijs {
+    margin: 0 0 15px 0;
+    font-weight: bold;
+    color: #c0392b;
+}
+
+.knop {
+    background-color: #e63946;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: auto;
+    transition: background 0.2s;
+}
+
+.knop:hover {
+    background-color: #c1121f;
+}
+/* De container die de foto en tekst naast elkaar zet */
+.product-detail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+/* De afbeelding aan de linkerkant */
+.product-detail img {
+    width: 100%;
+    max-width: 350px; /* Hier bepaal je hoe breed de foto maximaal mag zijn */
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* De tekstcontainer aan de rechterkant */
+.product-detail .info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* De titel: lekker groot en dikgedrukt */
+.product-detail h2 {
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+/* De prijs */
+.product-detail .prijs {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #c0392b;
+    margin: 0 0 15px 0;
+}
+
+/* De beschrijving */
+.product-detail p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
